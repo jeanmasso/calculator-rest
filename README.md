@@ -70,7 +70,10 @@ curl -X POST http://localhost:8000/api/calculator/calculate \
 - **KO (erreur de type)** :
   ```json
   {
-    "error": "JSON invalide: ..."
+    "success": false,
+    "error": "Erreur serveur: The type of the \"a\" attribute for class \"App\\DTO\\CalculationRequest\" must be one of \"float\" (\"string\" given).",
+    "supportedOperations": null,
+    "details": null
   }
   ```
   ou erreur 500 si l’exception n’est pas gérée.
